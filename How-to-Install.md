@@ -1,11 +1,16 @@
 With [npm](http://npmjs.org) do:
 
-    $ npm install adm-zip
+```sh
+npm install adm-zip
+```
 
 With git:
 
-    $ git clone git://github.com/cthackers/adm-zip.git
+```sh
+git clone git://github.com/cthackers/adm-zip.git
+```
 
-By downloading from github:
+By downloading from GitHub:
 
-   Download zip or tarball from [download page](https://github.com/cthackers/adm-zip/downloads) and extract the zip.js in your project
+- Download the zip or tarball from the [download page](https://github.com/cthackers/adm-zip/downloads)
+- Extract the zip.js into a project folder
